@@ -1,6 +1,6 @@
 # Active State
 
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 ## Current status
 
@@ -10,7 +10,7 @@ Last updated: 2026-11-29
 - No fixed winter hourly budget is active. The planned November availability calibration is inconclusive because the great-toe injury interrupted exposure and no current minimum, target or maximum availability was reported. Continue using the confirmed queue without diagnosing undertraining from the historical 4-6-hour budget.
 ## Current restrictions and response rules
 
-- **Great toe / return context:** On 2026-11-17 Danielius explained that a great-toe injury had interrupted training and reported that it is now fine; side, injury type and impact tolerance are unconfirmed. He chose easy swimming rather than the prescribed easy run as a gradual return. This supports the interruption's reported cause, not poor plan adherence. Easy swimming does not yet establish running tolerance; defer fast/long running until an easy running exposure and subsequent response are acceptable. Respond to renewed toe pain or altered gait without inferring a diagnosis.
+- **Great toe / return context:** On 2026-11-17 Danielius explained that a great-toe injury had interrupted training and reported that it is now fine; side, injury type and impact tolerance are unconfirmed. He chose easy swimming rather than the prescribed easy run as a gradual return. This supports the interruption's reported cause, not poor plan adherence. A 2026-11-29 running exposure is now recorded in COROS (activity `482120058139607340`), but its subjective effort and subsequent toe response remain unreported. Do not describe running exposure as absent; defer fast/long running until this exposure's easy intent and acceptable subsequent response are established. Respond to renewed toe pain or altered gait without inferring a diagnosis.
 
 - **Right calf:** the 2026-10-02 tension settled after walking/slower running and later reports were calm. No anticipatory discipline-wide hold remains. Actual recurrence defers fast/long work; increasing symptoms stop running.
 - **Calf and shoulder:** do not ask routine or repeated status questions. Danielius reports changes. Respond to actual worsening or new focal/progressive pain, altered gait, night pain, weakness or meaningful loss of motion.
